@@ -1,0 +1,17 @@
+.main {
+  padding: 50px;
+  text-align: center;
+}
+
+.btn {
+  padding: 10px 20px;
+  background-color: #2196f3;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.btn:hover {
+  background-color: #0b7dda;
+}
